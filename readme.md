@@ -109,9 +109,7 @@ I'm a PhD Research Scholar at Geospatial Engineering, Department of Civil Engine
 
 ### 📚 Publications & Research
 
-<div align="center">
-
-<div style="text-align: justify; max-width: 800px; margin: 0 auto; font-size: 15px; line-height: 1.6;">
+<div style="text-align: justify; max-width: 900px; margin: 0 auto; font-size: 15px; line-height: 1.8; padding: 0 20px;">
 
 1. **Kumar, A.**, Khare, S., & Rossi, S. (2025). PhenoAI: A deep learning Python framework to process close-range time-lapse PhenoCam data. *Ecological Informatics, 88*, 103134. [https://doi.org/10.1016/j.ecoinf.2025.103134](https://doi.org/10.1016/j.ecoinf.2025.103134)
 
@@ -122,7 +120,10 @@ I'm a PhD Research Scholar at Geospatial Engineering, Department of Civil Engine
 4. **Kumar, A.**, Khare, S., & Rossi, S. (2024). PhenoAI: An AI-based Python framework to process close-range time-lapse PhenoCam data. *SSRN Preprint*. [https://dx.doi.org/10.2139/ssrn.4895853](https://dx.doi.org/10.2139/ssrn.4895853)
 
 5. Bharadwaj, T., **Kumar, A.**, & Khare, S. (2023). Smart agriculture platforms: Case studies. In *Technological Prospects and Social Applications of Society 5.0* (pp. 169–176). CRC Press. [https://doi.org/10.1201/9781003324720-15](https://doi.org/10.1201/9781003324720-15)
+
 </div>
+
+<div align="center">
 
 #### 🎓 Research Metrics
 <table>
