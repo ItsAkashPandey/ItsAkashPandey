@@ -2,9 +2,8 @@
 
 <!-- Profile Views Counter -->
 <p align="right">
-  <a href="https://yhype.me/" target="_blank" title="Click to see detailed analytics">
-    <img src="https://komarev.com/ghpvc/?username=ItsAkashPandey&label=Views&color=0891b2&style=flat-square&logo=eye" alt="Profile Views" />
-  </a>
+<img src="https://komarev.com/ghpvc/?username=ItsAkashPandey&label=Views&color=0891b2&style=flat-square&logo=eye" />
+
 </p>
 
 <h1 align="center">Welcome to My GitHub Profile! 👨‍🔬</h1>
