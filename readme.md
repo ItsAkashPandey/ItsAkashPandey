@@ -1,11 +1,11 @@
-<h2 align="center">Hi 👋, I am Akash Kumar</h2>
+<h2 align="center">Hi 👋, I am Akash Kumar
 
 <!-- Profile Views Counter -->
 <p align="right">
 <img src="https://komarev.com/ghpvc/?username=ItsAkashPandey&label=Views&color=0891b2&style=flat-square&logo=eye" />
 
 </p>
-
+</h2>
 <h1 align="center">Welcome to My GitHub Profile! 👨‍🔬</h1>
 <p align="center">
   <em>Researcher in Geospatial Engineering</em>
