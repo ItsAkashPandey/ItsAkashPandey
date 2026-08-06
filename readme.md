@@ -42,7 +42,7 @@
 
 <div style="text-align: justify; max-width: 800px; margin: 0 auto;">
 
-I'm a PhD Research Scholar at Geospatial Engineering, Department of Civil Engineering, <b> IIT Roorkee </b>. My primary research focuses on Crop and forest phenology. Currently I'm working on the project - <b>"Multi-scale, multi-temporal crop phenology analysis using PhenoCam and satellite data".</b>
+I am a Project Fellow (postdoctoral) at Geospatial Engineering, Department of Civil Engineering, <b>IIT Roorkee</b>. I have done my PhD from the same institute. My primary research focuses on Crop and forest phenology. My PhD thesis title was <b>"Multi-scale analysis of crop phenology using PhenoCam and satellite data".</b>
 </div>
 
 ---
