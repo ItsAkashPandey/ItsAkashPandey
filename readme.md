@@ -107,15 +107,17 @@ I am a Project Fellow (postdoctoral) at Geospatial Engineering, Department of Ci
 
 ### 📚 Publications & Research
 
-1. **Kumar, A.**, Khare, S., & Rossi, S. (2025). PhenoAI: A deep learning Python framework to process close-range time-lapse PhenoCam data. *Ecological Informatics, 88*, 103134. https://doi.org/10.1016/j.ecoinf.2025.103134  
+1. **Kumar, A.** & Khare, S. (2026). Evaluation of PlanetScope and Sentinel-2 derived wheat crop phenology using infrared-enabled PhenoCam and field observations. *Ecological Informatics, 96*, 103821. https://doi.org/10.1016/j.ecoinf.2026.103821
 
-2. **Kumar, A.**, Noolu, G. S. S., Khare, S., & Rossi, S. (2025). A comparison of PhenoCam and satellite indices with in-situ observations for black spruce in the boreal forest of Quebec, Canada. *Ecological Informatics, 88*, 103137. https://doi.org/10.1016/j.ecoinf.2025.103137  
+2. **Kumar, A.**, Khare, S., & Rossi, S. (2025). PhenoAI: A deep learning Python framework to process close-range time-lapse PhenoCam data. *Ecological Informatics, 88*, 103134. https://doi.org/10.1016/j.ecoinf.2025.103134  
 
-3. **Kumar, A.**, Noolu, G. S. S., Khare, S., & Rossi, S. (2024). Linking Phenocam Derived Phenology With Satellite and Field Observations in the Evergreen Forest. In *2024 IEEE India Geoscience and Remote Sensing Symposium (InGARSS)* (pp. 1–4). Goa, India. https://doi.org/10.1109/InGARSS61818.2024.10984047  
+3. **Kumar, A.**, Noolu, G. S. S., Khare, S., & Rossi, S. (2025). A comparison of PhenoCam and satellite indices with in-situ observations for black spruce in the boreal forest of Quebec, Canada. *Ecological Informatics, 88*, 103137. https://doi.org/10.1016/j.ecoinf.2025.103137  
 
-4. **Kumar, A.**, Khare, S., & Rossi, S. (2024). PhenoAI: An AI-based Python framework to process close-range time-lapse PhenoCam data. *SSRN Preprint*. https://dx.doi.org/10.2139/ssrn.4895853  
+4. **Kumar, A.**, Noolu, G. S. S., Khare, S., & Rossi, S. (2024). Linking Phenocam Derived Phenology With Satellite and Field Observations in the Evergreen Forest. In *2024 IEEE India Geoscience and Remote Sensing Symposium (InGARSS)* (pp. 1–4). Goa, India. https://doi.org/10.1109/InGARSS61818.2024.10984047  
 
-5. Bharadwaj, T., **Kumar, A.**, & Khare, S. (2023). Smart agriculture platforms: Case studies. In *Technological Prospects and Social Applications of Society 5.0* (pp. 169–176). CRC Press. https://doi.org/10.1201/9781003324720-15  
+5. **Kumar, A.**, Khare, S., & Rossi, S. (2024). PhenoAI: An AI-based Python framework to process close-range time-lapse PhenoCam data. *SSRN Preprint*. https://dx.doi.org/10.2139/ssrn.4895853  
+
+6. Bharadwaj, T., **Kumar, A.**, & Khare, S. (2023). Smart agriculture platforms: Case studies. In *Technological Prospects and Social Applications of Society 5.0* (pp. 169–176). CRC Press. https://doi.org/10.1201/9781003324720-15  
 
 ---
 
