@@ -126,13 +126,13 @@ I am a Project Fellow (postdoctoral) at Geospatial Engineering, Department of Ci
 <table>
 <tr>
 <td align="center">
-<img src="https://img.shields.io/badge/Publications-5-success?style=for-the-badge&logo=google-scholar&logoColor=white"/>
+<img src="https://img.shields.io/badge/Publications-6-success?style=for-the-badge&logo=google-scholar&logoColor=white"/>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/Citations-5+-informational?style=for-the-badge&logo=google-scholar&logoColor=white"/>
+<img src="https://img.shields.io/badge/Citations-15+-informational?style=for-the-badge&logo=google-scholar&logoColor=white"/>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/Reads-1038+-orange?style=for-the-badge&logo=researchgate&logoColor=white"/>
+<img src="https://img.shields.io/badge/Reads-8038+-orange?style=for-the-badge&logo=researchgate&logoColor=white"/>
 </td>
 </tr>
 </table>
